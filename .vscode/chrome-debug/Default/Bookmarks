@@ -1,0 +1,69 @@
+{
+   "checksum": "301d1b6a2c1ee120c1ecf48790e11127",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13267914486124682",
+            "date_last_used": "0",
+            "guid": "a3c05365-6dea-4e71-99f8-ff26963533d3",
+            "id": "5",
+            "name": "Gmail",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService"
+         }, {
+            "date_added": "13267914486128481",
+            "date_last_used": "13403632345667399",
+            "guid": "c3967f15-a708-438c-a77a-fffe4b51d282",
+            "id": "6",
+            "name": "YouTube",
+            "type": "url",
+            "url": "https://youtube.com/"
+         }, {
+            "date_added": "13264959113274083",
+            "date_last_used": "0",
+            "guid": "dc844fea-f416-4ac8-9bf7-1deaa26fea61",
+            "id": "7",
+            "name": "Maps",
+            "type": "url",
+            "url": "https://maps.google.com/"
+         }, {
+            "date_added": "13267971849225989",
+            "date_last_used": "13404928548368577",
+            "guid": "e33c9421-aefb-4ae8-b2b6-078f26b1c39f",
+            "id": "8",
+            "name": "",
+            "type": "url",
+            "url": "https://www.youtube.com/watch?v=bru36f-eg7U"
+         } ],
+         "date_added": "13424176039543821",
+         "date_last_used": "0",
+         "date_modified": "13267971849225989",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13424176039543821",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13424176039543821",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CqgBCocBCIiBAhKAASAAkgFsCmoKDmNocm9tZV9zeW5jX2JtEgU1MSFibRoSCc1n0mChUgYAEc1n0mChUgYAIjQJftWUYKFSBgAQAxmAqPLIOxAaGSABKhw1MSFibS9mZDo5MTYzNzIzNTU5NDY4ODkzMTYxKc6j0mChUgYA6gEMCI+50NAGEPjAj54DEgAqGGFnd3c3N3AvMUlha3N1N3JOS0E1eVE9PUgDEq0CCAcSqAIKHFlLMjF6SDJjek8wYWZ0ZEd4bmxxYm9mdjlGMD0SpgFaOkFEcXRBWnphdlV5N09RYmJJSEZHb0Y2Y1lFcnA4SDBMVk82Uzg1UVRFeUllc1pLUFU1blB4ZDRDN1VBNk5RRUZlT1BVYncrUWNSOG9qM0JpMk5UN3hCUXdKQ015K2trTmk5Z2xYWTI1S25kamhqek9OMGQzOVZ1K0d4MXpQclIvUFRKYU4wM0lLTXBnL0pkeWttRjBWbHo2bEFXUzNWaGM1UT09GAAgACgAMJ/i14i1oIsDOITW3+OUL0CE1t/jlC9KHE9CME04NFpOOUd0blFGNGRIakFyYnQzWk1Ndz1aHyId3U5OQXp4YW1PR2RWL0NaVDR3N2FMVmt2L3VjVT1lpPvomBKtAggGEqgCChwxMXVnN0tCeVEwT1ZhUUdiTU9OZUZMR0VnbGM9EqYBWjpBRHF0QVp6YXZVeTdPUWJiSUhGR29GNmNZRXJwOEgwTFZPNlM4NVFURXlJZXNaS1BVNExSRFpmaGVNSjd2UndlY1prZmNzUjdsSC8yU2dkblYxUm5PeUVNdU5EU01OOVhUVnZWY3NCT09UcWtPSDdtOVdrc0lobE1aUEo3ZS80OCs1ZUhiTU12MkJWY3AzYS9LRU56R3FJQmR1RGJPQU5GWnc9PRgAIAAoADDpneKPof6PAziE1t/jlC9AhNbf45QvShxTZU1kS0pyTThWQ2MvSXEzK2NJbld2eUF1R3c9Wh8iHbtpUTNiU2VBV0tuT2p1d0FCRWlHazFHaUErWXc9ZUP4bYASrAIIBRKnAgocQVRxVW8wazc1cndUaWgxd29CcWlpR2E5c2tnPRKmAVo6QURxdEFaemF2VXk3T1FiYklIRkdvRjZjWUVycDhIMExWTzZTODVRVEV5SWVzWktQVTRCdUNYVndyb3ZNakZvTEFmM1hRMGJNUll1UEw2MWVQbXNpQmdCSStZdHJCQ1lJR2VCQzRTTDA4SWNCcDlxMVpQU3hOTkppL0ZEdFJqUVlzVmU2YXRFWi9sV1V2TEFQZG80WlVFd1RaSHBadWVnVThBPT0YACAAKAAwnIO5sNekiwM4hNbf45QvQITW3+OUL0ocUktoWHZERFNhTlE5Mzkrekg1N2ozMnpES2JNPVoeIhx3R0RBWDFzZ1NHb3pvTFVMVHlNb0svRDhRS2s9ZZs9hbYSqwEIARKmAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRJOWjpBRHF0QVp3Q2hmRkJtbnNJenRrcDlDYnlhSWw5RGN1MTNMckU5cnNPVGdSZkQrNTJRaGYxWjY2UnYwYmU0ZVh0WG1NcHVyV0N2NEFyGAAgACgAMJqB1IW1oIsDOABAAEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAAASrQIICBKoAgocYUVmOEVCVW5FckV0K0xDVnlkTXJqZGhaNEJZPRKmAVo6QURxdEFaemF2VXk3T1FiYklIRkdvRjZjWUVycCtYc2w4WHBURXdwWlVvYnB3aC84WUtIVHRsTkNUVFNZQ2t2QUVpa0pBSjVwSHpNbU05S1BkOUZ5YS9oSzFMVFJnNlVlaHFxVEN1R0Z0RU92STloVlpFQ24xMWhYMWYxZTRGQlBpQU5sdUV2aGc4NFlmbC9FWTFBV1RiNzNrc25qUlprNDd3PT0YACAAKAAwqMWf4/2jkAM4i4nH76QvQIuJx++kL0occ2dxSGt1K3lVdGRiWFlVaURGVndaWjRFTGljPVofIh3ueHo1UW9LTEFIMlhCdTdCWk5tNXM2ZU9zTHlvPWVD+G2AEsMBCAISvgEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SZlo6QURxdEFaeUJ5dU5neVNJYklVdVU4TFpUdGxKUkN3eThPZDVhVTlRN1FOTjRmTG5yUGFkb1J5VVdwQytzM2Q1UndsbVZyR2RqdDg0ZHJtQk50bFdOMVZ6aU4vYm54Qi84c0E9PRgAIAAoADCagdSFtaCLAzgAQABKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAEsMBCAMSvgEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFad2dESnBPMHZUTWNFKzdRWW9rT3VseU5VMSt2Wi9aNWZoc0RQRmt3ZVR0bk4wR3Z3cFhkWUZuWVZEV2R1MEJTRkN5eE1aSGY4b1FNb2x2WFBlbVI1Tjl1QWxMekE9PRgAIAAoADCagdSFtaCLAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAMAE4AA==",
+   "version": 1
+}

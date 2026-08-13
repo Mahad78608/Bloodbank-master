@@ -1,0 +1,27 @@
+﻿{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="dashboard-card">
+  <h2 class="page-title">Dashboard</h2>
+  <p class="section-subtitle">
+    {% if session.get('loggedin') and session.get('username') %}
+      Hello, <strong>{{ session['username'] }}</strong>! There are currently <strong>{% if data %}{{ data[0][0] }}{% else %}0{% endif %}</strong> active donors.
+    {% else %}
+      There are currently <strong>{% if data %}{{ data[0][0] }}{% else %}0{% endif %}</strong> active donors.
+    {% endif %}
+  </p>
+
+  <div class="btn-group-custom">
+    <a class="btn-custom btn-red" href="{{ url_for('register') }}">Register Donor</a>
+    <a class="btn-custom btn-amber" href="{{ url_for('view') }}">Active Donors</a>
+    <a class="btn-custom btn-blue" href="{{ url_for('view2') }}">Search Donors</a>
+  </div>
+
+  <div class="text-center" style="margin-top: 10px;">
+    <h3 class="section-subtitle">Total Active Donors: {% if data %}{{ data[0][0] }}{% else %}0{% endif %}</h3>
+    <img src="{{ url_for('static', filename='images/blood-link-logo.png') }}" class="hero-graphic" alt="Blood Link logo">
+  </div>
+</div>
+
+{% endblock %}

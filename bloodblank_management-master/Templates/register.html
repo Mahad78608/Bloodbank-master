@@ -1,0 +1,73 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="page-card">
+  <h2>Register New Donor</h2>
+  <form class="form-horizontal" action="{{ url_for('register') }}" method="POST">
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="name">Full Name</label>
+      <div class="col-sm-9">
+        <input type="text" class="form-control" id="name" name="name" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="email">Email</label>
+      <div class="col-sm-9">
+        <input type="email" class="form-control" id="email" name="email" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="phno">Phone Number</label>
+      <div class="col-sm-9">
+        <input type="text" class="form-control" id="phno" name="phno" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="blood_group">Blood Group</label>
+      <div class="col-sm-9">
+        <input type="text" class="form-control" id="blood_group" name="blood_group" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="weight">Weight</label>
+      <div class="col-sm-9">
+        <input type="text" class="form-control" id="weight" name="weight" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="gender">Gender</label>
+      <div class="col-sm-9">
+        <select class="form-control" id="gender" name="gender" required>
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="dob">Date of Birth</label>
+      <div class="col-sm-9">
+        <input type="date" class="form-control" id="dob" name="dob" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="address">Address</label>
+      <div class="col-sm-9">
+        <textarea class="form-control" id="address" name="address" rows="3" required></textarea>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-3" for="adharno">ID No</label>
+      <div class="col-sm-9">
+        <input type="text" class="form-control" id="adharno" name="adharno" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <div class="col-sm-offset-3 col-sm-9">
+        <button type="submit" class="button-primary">Register Donor</button>
+      </div>
+    </div>
+  </form>
+</div>
+{% endblock %}
